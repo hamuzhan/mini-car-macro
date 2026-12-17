@@ -1,7 +1,13 @@
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  server: { port: 5186, watch: { ignored: ['**/.cache/**'] } },
+  server: {
+    host: '0.0.0.0',
+    port: 5186,
+    strictPort: true,
+    allowedHosts: ['.ts.net'],
+    watch: { ignored: ['**/.cache/**'] },
+  },
   build: {
     // Let the browser cache the engine independently of scene and UI changes.
     rolldownOptions: {
