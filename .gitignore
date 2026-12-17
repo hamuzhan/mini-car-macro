@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+.cache/
+__pycache__/
+
+# large original source assets (only needed to regenerate public/assets)
+20261218013722_d90981da.glb
+20261218014849_d6db1b1a.glb
+photo_studio_loft_hall_4k.exr
